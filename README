@@ -23,10 +23,10 @@ The `README.md` file must also be located at the root.
 ## Resources
 ### Networking Concepts
 To succeed in this project, the following concepts were studied:
-**TCP/IP Addressing**: Understanding how IP addresses identify devices[cite: 66, 189, 190].
-**Subnet Mask**: Learning how to define the boundaries of a network segment[cite: 66, 203].
-**Default Gateway**: Understanding the exit point for packets leaving a local network[cite: 66, 203].
-**Routers and Switches**: The hardware used to move data between and within networks[cite: 189, 203].
+**TCP/IP Addressing**: Understanding how IP addresses identify devices.
+**Subnet Mask**: Learning how to define the boundaries of a network segment.
+**Default Gateway**: Understanding the exit point for packets leaving a local network.
+**Routers and Switches**: The hardware used to move data between and within networks.
 	**OSI Layers**: The 7-layer framework for communication protocols:
 	1. **Physical**: Hardware, cables, and bits.
 	2. **Data Link**: MAC addresses and switching (frames).
