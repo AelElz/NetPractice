@@ -1,0 +1,47 @@
+This project has been created as part of the 42 curriculum by ael-azha.
+
+## Description
+NetPractice is a practical exercise designed to introduce the basics of computer networking.
+The goal is to configure small-scale networks using TCP/IP addressing, subnet masks, and default gateways.
+The project consists of 10 levels that must be completed using a training interface.
+
+## Instructions
+### How to Run the Interface
+1. Download the project files and extract them to a folder.
+2. Open the `index.html` file in a web browser (Google Chrome or a Chromium-based browser is recommended).
+3. Enter your login (`ael-azha`) in the "Training" tab to access your specific configuration.
+
+### Execution and Exporting
+Solve the networking problems by adjusting the unshaded fields in the diagram.
+Click the **[Check again]** button to verify if the configuration is correct.
+Once a level is successfully completed, click the **[Get my config]** button to export the configuration file.
+
+### Submission Requirements
+A total of 10 exported configuration files (one per level) must be placed at the root of the Git repository.
+The `README.md` file must also be located at the root.
+
+## Resources
+### Networking Concepts
+To succeed in this project, the following concepts were studied:
+**TCP/IP Addressing**: Understanding how IP addresses identify devices[cite: 66, 189, 190].
+**Subnet Mask**: Learning how to define the boundaries of a network segment[cite: 66, 203].
+**Default Gateway**: Understanding the exit point for packets leaving a local network[cite: 66, 203].
+**Routers and Switches**: The hardware used to move data between and within networks[cite: 189, 203].
+	**OSI Layers**: The 7-layer framework for communication protocols:
+	1. **Physical**: Hardware, cables, and bits.
+	2. **Data Link**: MAC addresses and switching (frames).
+	3. **Network**: IP addresses and routing (packets).
+	4. **Transport**: Reliable delivery (TCP/UDP).
+	5. **Session**: Managing connections.
+	6. **Presentation**: Data translation and encryption.
+	7. **Application**: User interface (HTTP, FTP).
+
+### Useful Links
+* [Cisco - What is an IP Address?](https://www.cisco.com/c/en/us/solutions/glossary/ip-address.html)
+* [Cloudflare - What is the OSI Model?](https://www.cloudflare.com/learning/ddos/glossary/open-systems-interconnection-model-osi/)
+* [Subnetting Practice Tool](https://subnetipv4.com/)
+
+### AI Usage
+AI was utilized as a technical tutor to explain the theoretical differences between OSI layers and the logic behind subnetting.
+AI tools helped reduce repetitive research tasks by providing quick technical summaries.
+All technical explanations provided by the AI were critically reviewed, tested within the training interface, and discussed with peers to ensure full understanding before implementation.
